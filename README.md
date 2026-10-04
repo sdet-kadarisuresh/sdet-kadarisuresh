@@ -1,72 +1,91 @@
-# 🎯 ISTQB Certified SDET | 3+ Years Experience
+# 👋 Hi, I'm Suresh Kadari
 
-**Suresh Kadari** | Software Development Engineer in Test
+### QA Automation Engineer | Playwright & TypeScript | Selenium & Java
 
----
+I’m a QA Automation Engineer passionate about software quality, test automation, and building reliable testing solutions. I enjoy automating end-to-end user journeys, exploring cross-browser behavior, investigating defects, and integrating automated tests into CI/CD pipelines.
 
-## 📊 Quick Stats
-
-- ✅ ISTQB Certified QA Automation Professional
-- 🎯 Reduced regression cycles by 30%
-- 🐛 Minimized production defect leakage by 15%
-- 📈 Achieved >90% test coverage
+🎯 **Focus:** QA Automation • SDET • Test Framework Development • Continuous Testing
 
 ---
 
-## 💡 About Me
+## 🚀 Featured Project
 
-ISTQB Certified QA Automation Engineer with 2+ years delivering high-quality Web, Mobile, and API applications. I specialize in building scalable automation frameworks that reduce testing time and enable faster releases.
+### 🧪 Playwright TypeScript E-Commerce Automation
+
+A hands-on UI automation framework for the SauceDemo e-commerce application.
+
+**Highlights**
+- ✅ End-to-end UI automation for login, products, cart, and checkout
+- 🌐 Cross-browser execution with Chromium, Firefox, and WebKit
+- 🧩 Organized test scenarios and reusable test interactions
+- 📊 Playwright HTML and Allure reporting
+- ⚙️ GitHub Actions CI/CD integration
+- 🔍 Failure debugging with screenshots, traces, and videos
+- 📈 Allure report published through GitHub Pages
+
+🔗 **[Explore the GitHub Repository](https://github.com/sdet-kadarisuresh/playwright-typescript-ecommerce-automation)**
+
+📊 **[View the Live Allure Report](https://sdet-kadarisuresh.github.io/playwright-typescript-ecommerce-automation/)**
+
+⚙️ **[View GitHub Actions](https://github.com/sdet-kadarisuresh/playwright-typescript-ecommerce-automation/actions)**
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Automation Testing:**
-- Selenium WebDriver, Playwright, Java, TestNG
-- Cucumber (BDD), POM, Data-Driven Frameworks
-- Maven, Allure Reports
+**UI Automation**
+- Playwright, TypeScript
+- Selenium WebDriver, Java
+- TestNG, Cucumber, Page Object Model (POM)
 
-**API Testing:**
-- Rest Assured, Postman, Swagger
-- OAuth 2.0, JWT authentication
-- JSON/XML data handling
+**API Testing**
+- Postman, REST API testing
+- Rest Assured
 
-**Performance Testing:**
-- JMeter - Load, Stress, Endurance Testing
+**Testing & Quality Engineering**
+- Functional, regression, smoke, sanity, and integration testing
+- End-to-end and cross-browser testing
+- Test scenario design, defect reporting, and failure analysis
 
-**CI/CD & DevOps:**
-- Jenkins, GitHub Actions, Docker
-- CI/CD Pipeline Design
-- Automated Test Execution
+**CI/CD & Version Control**
+- Git, GitHub
+- GitHub Actions
+- Automated test execution and reporting
 
-**Databases:**
-- SQL, MySQL, Oracle, SQL Server
-
-**Testing Types:**
-- Functional, Regression, Smoke, Sanity
-- Integration, E2E, Cross-Browser, Mobile
-- UAT, Performance, Security Testing
+**Reporting & Database**
+- Playwright HTML Reporter, Allure Reports
+- SQL and database validation
 
 ---
 
-## 📚 Featured Projects
+## 🏗️ What I Value in Test Automation
 
-- [JavaScript Fundamentals for SDET](https://github.com/sdet-kadarisuresh/javascript-practice)
-- Selenium Java Framework (Coming Soon)
-- Playwright TypeScript Framework (Coming Soon)
+- **Maintainability:** Write clear, organized, reusable tests.
+- **Reliability:** Validate important application workflows.
+- **Debugging:** Investigate failures using reports and diagnostic evidence.
+- **Continuous improvement:** Learn new tools and apply them through practical projects.
+
+---
+
+## 📚 Currently Improving
+
+- Advanced Playwright and TypeScript
+- Core Java and Selenium automation
+- API test automation
+- CI/CD workflows and automation framework design
 
 ---
 
 ## 🤝 Let's Connect
 
-- **GitHub:** [@sdet-kadarisuresh](https://github.com/sdet-kadarisuresh)
-- **LinkedIn:** https://www.linkedin.com/in/suresh2k022
-- **Email:** suresh2k02@gmail.com
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/suresh2k022)
+
+💻 **GitHub:** [Explore my repositories](https://github.com/sdet-kadarisuresh)
+
+I'm happy to connect with QA engineers, SDETs, developers, and recruiters interested in test automation and software quality.
 
 ---
 
-### Connect:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/suresh2k022)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:suresh2k02@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/sdet-kadarisuresh)
-**Last Updated:** March 29, 2026
+<p align="center">
+  <strong>Build. Automate. Validate. Deliver Quality. 🚀</strong>
+</p>
