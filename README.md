@@ -1,4 +1,4 @@
-# 🎯 ISTQB Certified SDET | 2+ Years Experience
+# 🎯 ISTQB Certified SDET | 3+ Years Experience
 
 **Suresh Kadari** | Software Development Engineer in Test
 
