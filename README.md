@@ -78,7 +78,7 @@ A hands-on UI automation framework for the SauceDemo e-commerce application.
 
 ## 🤝 Let's Connect
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/suresh2k022)
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/suresh-sdet/)
 
 💻 **GitHub:** [Explore my repositories](https://github.com/sdet-kadarisuresh)
 
