@@ -15,7 +15,7 @@
 
 ---
 
-## 🎯 What I Build
+## 🎯What I Build
 
 - **Reliable Web UI Automation:** Multi-browser test suites using **Java / Selenium 4** and **Playwright / TypeScript** with explicit synchronization and dynamic wait strategies.
 - **API & Contract Testing:** Automated microservices testing using **REST Assured** with Jackson POJO serialization and strict JSON Schema validation.
