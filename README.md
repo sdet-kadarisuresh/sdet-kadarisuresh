@@ -124,7 +124,7 @@ Six hands-on projects demonstrating scalable test automation frameworks, infrast
 3. **Shift-Left API Contract Verification:**
    - Enforce schema contracts at the API layer to catch microservice payload regressions before they cascade into UI-level failures.
 4. **Infrastructure Tuning:**
-   - Configure container shared memory (`/dev/shm 2 GB`) and pre-flight healthcheck verification to reduce Chromium/browser instability in headless CI runners.
+   - Configure container shared memory (`/dev/shm 2 GB`) and pre-flight healthcheck verification to reduce Chromium/browser instability in headless CI runners
 
 ---
 
